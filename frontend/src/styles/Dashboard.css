@@ -1,0 +1,110 @@
+.dashboard-main {
+  padding: 80px 20px 20px; /* header space */
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+  gap: 20px;
+}
+
+/* Add family card */
+.add-member-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2575fc;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border-radius: 12px;
+  cursor: pointer;
+  height: 150px;
+  transition: all 0.3s ease;
+}
+.add-member-card:hover {
+  background: #6a11cb;
+}
+
+/* Member cards */
+.member-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.member-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.member-card h3 {
+  margin: 5px 0;
+}
+.member-card p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.member-actions button {
+  margin: 3px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.member-actions button:nth-child(1) { background:#f0ad4e; color:white; }
+.member-actions button:nth-child(2) { background:#d9534f; color:white; }
+.member-actions button:nth-child(3) { background:#5bc0de; color:white; }
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+.modal-card {
+  background:#fff;
+  padding: 25px;
+  border-radius:12px;
+  width: 90%;
+  max-width: 400px;
+}
+.modal-card h2 {
+  margin-bottom: 15px;
+  color:#2575fc;
+}
+.modal-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+.modal-actions {
+  display:flex;
+  justify-content: space-between;
+}
+.modal-actions button {
+  padding: 8px 14px;
+  border-radius:8px;
+  font-weight:600;
+  border:none;
+  cursor:pointer;
+}
+.modal-actions button:first-child { background:#2575fc; color:white; }
+.modal-actions button:last-child { background:#ccc; color:#333; }
+
+/* Responsive */
+@media(max-width:768px){
+  .dashboard-grid { grid-template-columns: repeat(auto-fill,minmax(180px,1fr)); }
+  .add-member-card, .member-card { height: 130px; }
+}
